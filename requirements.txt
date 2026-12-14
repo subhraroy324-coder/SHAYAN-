@@ -1,2 +1,4 @@
-Flask==3.0.0
-requests==2.31.0
+python-telegram-bot>=20.7
+Flask>=3.0.0
+razorpay>=1.4.6
+requests>=2.31.0
